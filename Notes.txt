@@ -1,0 +1,4 @@
+Phase 1:
+Installation : express mongoose dotenv morgan(Logs every request coming to your server.) helmet(Adds security headers automatically.) Cookie-Parser(Reads cookies sent by the browser and stores them in:) cors
+
+

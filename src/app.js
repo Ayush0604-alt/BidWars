@@ -25,6 +25,9 @@ router.get("/get", (req, res) => {
 router.get("/error", (req, res) => {
   throw new Error("Test error working");
 });
+const authRoutes = require("./routes/auth.routes");
+
+app.use("/api/v1/auth", authRoutes);
 
 const errorHandler = require("./middleware/error.middleware");
 
